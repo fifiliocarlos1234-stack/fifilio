@@ -1,0 +1,52 @@
+margin-bottom: 15px;
+      font-size: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #000;
+      font-size: 14px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>fifilio.net IPTV</h1>
+    <nav>
+      <a href="#planos">Planos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <div class="hero">
+    <h2>Mais de 12.000 canais e filmes ao vivo!</h2>
+    <p>Qualidade HD, estabilidade e suporte via WhatsApp.</p>
+    <a href="#contato" class="btn">Assine Agora</a>
+  </div>
+  <section id="planos">
+    <h3>Planos Disponíveis</h3>
+    <ul>
+      <li>✔️ 1 mês – R25</li>
+      <li>✔️ 3 meses – R 60</li>
+      <li>✔️ 12 meses – R$ 150</li>
+    </ul>
+  </section>
+  <section id="contato">
+    <h3>Fale Conosco</h3>
+    <p>Atendimento via WhatsApp:</p>
+    <a href="https://wa.me/5598981678759" class="btn">Chamar Agora</a>
+  </section>
+  <footer>
+    © 2025 fifilio.net IPTV – Todos os direitos reservados.
+  </footer>
+</body>
+</html>
+```
